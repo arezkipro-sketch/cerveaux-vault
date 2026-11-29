@@ -2606,3 +2606,7 @@ Vérification publique ajoutée : les 10 pages affichent bien les metas publiée
 - Relances (étape 3) : aucune carte au badge "Contacté" actuellement (vérifié par lecture intégrale du fichier) → rien à rédiger aujourd'hui.
 - Aucun handle inventé, aucun chiffre fabriqué.
 - Mise à jour de la ligne "Dernière recherche" en haut de `tracking/influenceurs-hce-suivi.html` (ancienne ligne du 2026-11-28 remplacée par la nouvelle, pas dupliquée) + table des écartés incrémentée (~173 → ~174).
+
+## [2026-11-29] synthesis | Rien à synthétiser cette semaine
+- Fenêtre vérifiée : 2026-11-22 → 2026-11-29. Aucune entrée `## [YYYY-MM-DD] ingest | ...` dans cette fenêtre (dernier `ingest` réel du vault toujours 2026-08-07, "Étude de cas @JotaroSEO — 86 400 citations IA Bing/Copilot"). Les entrées de la semaine sont uniquement `outreach` (sourcing influenceurs HCE, quotidien, hors périmètre synthèse) — 7e semaine consécutive sans ingest (après 2026-10-11, 2026-10-18, 2026-10-25, 2026-11-01, 2026-11-15, 2026-11-23).
+- **Anomalie git corrigée en début de session** : `HEAD` trouvé détaché sur `b091fd5` (6 commits en avance sur `main`/`origin/main`, qui pointaient encore sur `348abe3`) — même symptôme récurrent déjà noté les 2026-10-23/25. Corrigé par `git checkout main` + `git merge --ff-only b091fd5` + `git push` ; `origin/main` était déjà à `b091fd5` donc aucune perte de commit, juste la référence locale `main` jamais réavancée.
