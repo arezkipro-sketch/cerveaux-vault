@@ -2642,3 +2642,8 @@ Vérification publique ajoutée : les 10 pages affichent bien les metas publiée
 - Relances (étape 3) : aucune carte au badge "Contacté" actuellement (vérifié par lecture intégrale du fichier) → rien à rédiger aujourd'hui.
 - Aucun handle inventé, aucun chiffre fabriqué.
 - Mise à jour de la ligne "Dernière recherche" en haut de `tracking/influenceurs-hce-suivi.html` (ancienne ligne du 2026-11-30 remplacée par la nouvelle, pas dupliquée). Table des écartés inchangée (~176).
+
+## [2026-12-01] maint | Anomalie git détachée corrigée (hors routine outreach)
+- `HEAD` trouvé détaché sur `fb753c3` juste après le commit outreach du jour (même symptôme récurrent documenté en tête de `CLAUDE.md`, déjà noté les 2026-10-23/25, 2026-11-23, 2026-11-29, 2026-11-30) — branche locale `main` figée sur `348abe3`, `origin/main` déjà avancée à `2d52722` (commit `maint` du 2026-11-30 jamais répercuté sur `main` local).
+- Vérifié que `fb753c3` descend bien de `origin/main` (`git merge-base --is-ancestor origin/main HEAD` → oui) avant toute action : aucun risque de perte.
+- Corrigé par `git checkout -B main fb753c3` (fast-forward pur) + `git push origin main` → `origin/main` à jour sur `fb753c3`, aucun commit perdu.
