@@ -2658,3 +2658,21 @@ Vérification publique ajoutée : les 10 pages affichent bien les metas publiée
 - Relances (étape 3) : aucune carte au badge "Contacté" actuellement (vérifié par lecture intégrale du fichier) → rien à rédiger aujourd'hui.
 - Aucun handle inventé, aucun chiffre fabriqué.
 - Mise à jour de la ligne "Dernière recherche" en haut de `tracking/influenceurs-hce-suivi.html` (ancienne ligne du 2026-12-01 remplacée par la nouvelle, pas dupliquée). Table des écartés inchangée (~176).
+
+## [2026-12-03] maint | Anomalie git détachée corrigée (hors routine outreach)
+- `HEAD` trouvé détaché sur `609f358` ("chore: sourcing influenceurs HCE du jour", commit du 2026-12-02 déjà loggé) en tout début de session — même symptôme récurrent documenté en tête de `CLAUDE.md` et dans plusieurs entrées précédentes (2026-10-23/25, 2026-11-23, 2026-11-29, 2026-11-30, 2026-12-01).
+- Vérifié que `609f358` descend bien de `origin/main` (`git merge-base --is-ancestor origin/main HEAD` → oui) avant toute action : aucun risque de perte.
+- Corrigé par `git checkout -B main 609f358` ; `origin/main` était en réalité déjà à jour sur ce commit (push antérieur silencieux côté serveur, juste non reflété localement) — aucun nouveau push nécessaire, juste la réparation de la branche locale.
+
+## [2026-12-03] outreach | Sourcing influenceurs HCE — 0 nouveau candidat, 1 écarté confirmable
+- Lu `CLAUDE.md` puis `wiki/concepts/marketing-influence-affiliation.md` avant sourcing.
+- Fichier de suivi lu intégralement avant toute modification, marqueurs CARD vérifiés intacts (16 ouvertures/16 fermetures, 16 handles uniques, aucun doublon, aucune carte au badge "Contacté").
+- Sourcing (étape 1, délégué à un fork dédié, `WebSearch` uniquement, ~26 requêtes, angles neufs désormais centrés sur les niches plutôt que races/villes — quasiment toutes épuisées depuis août) : refuges/SPA avec créateur individuel (pas l'association elle-même), YouTube Shorts/Twitch "IRL chien"/TikTok Live, salons canins 2026, roster agence My Pet Agency, marques concurrentes jamais essayées (Kurgo, Kiwiwalk, Wagwear, Fetch, Héroé, Chien-Chien, magazine "Chiens de France"), chiens avec prothèse/handicap, rééducation/kinésithérapie canine.
+- **0 nouveau candidat gabarit, 0 pépite pending.**
+- **1 nouvel écarté confirmable ajouté** : @lavie_de_sora (Thibault Laurent, 3 huskies Sora/Tsuki/Mizuomi) — ~420K abonnés Instagram vérifiés directement sur la page du compte → très largement trop gros (plafond IG 50K).
+- **Pistes nommées non confirmables, non ajoutées** (règle anti-fabrication) : "Socky" le cocker / Laure (woo.paris, aucun handle/chiffre trouvé) ; variante TikTok de La Vie de Sora (handle incertain) ; créateur de prothèses pour animaux (~20K+ IG selon Demotivateur, localisation non confirmée) ; @tj.the.frenchie (confirmé UK/US, hors audience France).
+- **Dédoublonnage confirmé** pour plusieurs pistes retrouvées via un classement ClickAnalytic 2021 (Johan & Ayoa/@mrtz_dogslife, @meiko.chienchien, @natsuleshiba, @wolf_instinct, Lapattenchantee, Sons Wolf Pack/@seven_malinois, @tibod_) — déjà présentes dans la table des écartés, non réinscrites.
+- **Constat** : gisement toujours stérile, désormais même sur des angles de niche fine (refuges, prothèses, agences, nouvelles marques).
+- Relances (étape 3) : aucune carte au badge "Contacté" actuellement (vérifié par lecture intégrale du fichier) → rien à rédiger aujourd'hui.
+- Aucun handle inventé, aucun chiffre fabriqué.
+- Mise à jour de la ligne "Dernière recherche" en haut de `tracking/influenceurs-hce-suivi.html` (ancienne ligne du 2026-12-02 remplacée par la nouvelle, pas dupliquée) + table des écartés incrémentée (~176 → ~177).
