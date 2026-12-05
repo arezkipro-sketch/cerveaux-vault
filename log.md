@@ -2688,3 +2688,16 @@ Vérification publique ajoutée : les 10 pages affichent bien les metas publiée
 - Relances (étape 3) : aucune carte au badge "Contacté" actuellement (vérifié par lecture intégrale du fichier) → rien à rédiger aujourd'hui.
 - Aucun handle inventé, aucun chiffre fabriqué.
 - Mise à jour de la ligne "Dernière recherche" en haut de `tracking/influenceurs-hce-suivi.html` (ancienne ligne du 2026-12-03 remplacée par la nouvelle, pas dupliquée). Table des écartés inchangée (~177).
+
+## [2026-12-05] outreach | Sourcing influenceurs HCE — 0 nouveau candidat, 0 écarté confirmable
+- Lu `CLAUDE.md` puis `wiki/concepts/marketing-influence-affiliation.md` avant sourcing.
+- Fichier de suivi lu intégralement avant toute modification, marqueurs CARD vérifiés intacts (16 ouvertures/16 fermetures, 16 handles uniques, aucun doublon détecté contre readyGrid/pendingGrid/écartés).
+- Sourcing (étape 1, en direct, `WebSearch` uniquement, 18 requêtes, angles neufs priorisant ce qui n'avait jamais été tenté) : races (dogue allemand, braque de Weimar, épagneul breton, teckel, whippet, setter irlandais, beagle, jack russell, caniche), disciplines/sports (agility, flyball, canicross/cani-rando par tranche d'abonnés), niches (vanlife avec chien, transformation chien de refuge, chien de troupeau/berger de travail, "dog dad" francophone), villes (Rennes, Nantes, Reims, Dijon, Pau), recherche directe `site:instagram.com` sur code promo harnais déjà actif, re-vérification woo.paris.
+- **0 nouveau candidat gabarit, 0 pépite pending, 0 nouvel écarté confirmable.**
+- **4 pistes nommées non confirmables, non ajoutées** (règle anti-fabrication) : "Lou et Ilana" (vanlife, citée par woo.paris, aucun handle/chiffre) ; Justine/Montana (bouvier bernois, van, interview Zoomalia, aucun handle) ; "Hachi the Husky" (@hachithehuskyyy, source québécoise, ancrage France non confirmé, chiffre non daté) ; Iku & Benoît (équipe de France canicross, interview Zoomalia, aucun réseau social mentionné).
+- **Dédoublonnage confirmé** pour des pistes retrouvées déjà en base aux écartés : @taki.theaussie, @chamseddinee, @lemonlecorgi, @tibod_ — non réinscrites.
+- **Constat** : gisement toujours stérile, désormais même sur races/disciplines/niches quasi exhaustivement couvertes depuis août (4e jour consécutif à 0 nouveau candidat gabarit).
+- Relances (étape 3) : aucune carte au badge "Contacté" actuellement (vérifié par lecture intégrale du fichier) → rien à rédiger aujourd'hui.
+- **Point de vigilance signalé dans le fichier** (non lié au sourcing du jour) : @oscar.cocker.spaniel et @petit.loup.francais ont leur relance finale rédigée et au badge "À valider" depuis le 2026-08-14 (`last-sent`="2026-08-12"), soit >3 mois sans envoi via `hce_outreach.py` — à vérifier côté humain.
+- Aucun handle inventé, aucun chiffre fabriqué.
+- Mise à jour de la ligne "Dernière recherche" en haut de `tracking/influenceurs-hce-suivi.html` (ancienne ligne du 2026-12-04 remplacée par la nouvelle, pas dupliquée) + ajout du point de vigilance sur les 2 relances non envoyées. Table des écartés inchangée (~177).
