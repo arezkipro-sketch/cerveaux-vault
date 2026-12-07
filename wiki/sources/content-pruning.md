@@ -2,7 +2,7 @@
 type: source
 title: "Élagage de contenu : la stratégie SEO pour 2025"
 slug: content-pruning
-raw: "[[raw/assets/Élagage de contenu  la stratégie SEO pour 2025.md]]"
+raw: "[[01 - SEO/5 - Contenu et Rédaction/09 - Élagage de contenu  la stratégie SEO pour 2025.md]]"
 source_url: "https://neilpatel.com/fr/blog/ce-quest-content-pruning/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-10-22

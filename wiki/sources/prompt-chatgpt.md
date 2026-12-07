@@ -2,7 +2,7 @@
 type: source
 title: "Le Pouvoir du Prompt ChatGPT dans la Transformation Numérique"
 slug: prompt-chatgpt
-raw: "[[raw/assets/Le Pouvoir du Prompt ChatGPT dans la Transformation Numérique.md]]"
+raw: "[[02 - GEO et IA/07 - Le Pouvoir du Prompt ChatGPT dans la Transformation Numérique.md]]"
 source_url: "https://neilpatel.com/fr/blog/le-pouvoir-du-prompt-chatgpt/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-09-30

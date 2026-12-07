@@ -2,7 +2,7 @@
 type: source
 title: "Fiche produit SEO : Comment optimiser pour Google et l'IA"
 slug: audreytips-fiche-produit-seo-ia
-raw: "[[raw/assets/Fiche produit SEO  Comment optimiser pour Google et l'IA]]"
+raw: "[[03 - E-commerce Shopify/01 - Fiche produit SEO  Comment optimiser pour Google et l'IA.md]]"
 author: "Audrey Tips (avec Gaëlle Vielajus)"
 date_published: 2026-04-03
 date_ingested: 2026-06-19

@@ -2,7 +2,7 @@
 type: source
 title: "Comment être premier sur Google : méthode SEO pour viser le Top 3"
 slug: 410-gone-premier-google-top3
-raw: "[[raw/assets/Comment être premier sur Google  méthode SEO pour viser le Top 3]]"
+raw: "[[01 - SEO/1 - Fondamentaux/02 - Comment être premier sur Google  méthode SEO pour viser le Top 3.md]]"
 author: "David Bardy (410-gone.fr)"
 date_published: 2025-12-23
 date_ingested: 2026-06-19

@@ -2,7 +2,7 @@
 type: source
 title: "llms.txt : à quoi sert ce fichier et pourquoi il devient stratégique"
 slug: llms-txt
-raw: "[[raw/assets/llms.txt  à quoi sert ce fichier et pourquoi il devient stratégique.md]]"
+raw: "[[02 - GEO et IA/04 - llms.txt  à quoi sert ce fichier et pourquoi il devient stratégique.md]]"
 source_url: "https://neilpatel.com/fr/blog/llms-txt-a-quoisert-ce-fichier/"
 author: "Neil Patel (NP Digital)"
 date_published: 2026-01-15

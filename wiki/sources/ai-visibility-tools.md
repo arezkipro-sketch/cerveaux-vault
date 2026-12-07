@@ -2,7 +2,7 @@
 type: source
 title: "Meilleurs Outils d'AI Visibility en 2026 : Guide Complet"
 slug: ai-visibility-tools
-raw: "[[raw/assets/Meilleurs Outils d’AI Visibility en 2026  Guide Complet.md]]"
+raw: "[[02 - GEO et IA/03 - Meilleurs Outils d’AI Visibility en 2026  Guide Complet.md]]"
 source_url: "https://neilpatel.com/fr/blog/al-visibility-en/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-11-28

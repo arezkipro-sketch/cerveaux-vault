@@ -2,7 +2,7 @@
 type: source
 title: "Stratégie de marque : pourquoi elle est clé et comment la créer"
 slug: strategie-de-marque
-raw: "[[raw/assets/Stratégie de marque pourquoi elle est clé et comment la créer.md]]"
+raw: "[[06 - Marketing/07 - Stratégie de marque pourquoi elle est clé et comment la créer.md]]"
 source_url: "https://neilpatel.com/fr/blog/strategie-de-marque/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-07-22

@@ -2,7 +2,7 @@
 type: source
 title: "Website redesign : transformez votre site en une véritable machine à résultats"
 slug: website-redesign
-raw: "[[raw/assets/Website redesign  transformez votre site en une véritable machine à résultats.md]]"
+raw: "[[06 - Marketing/08 - Website redesign  transformez votre site en une véritable machine à résultats.md]]"
 source_url: "https://neilpatel.com/fr/blog/website-redesign/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-09-05

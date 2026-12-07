@@ -2,7 +2,7 @@
 type: source
 title: "Comment bien rédiger ses fiches produits pour le SEO ?"
 slug: noiise-fiches-produits-seo
-raw: "[[raw/assets/Comment bien rédiger ses fiches produits pour le SEO]]"
+raw: "[[03 - E-commerce Shopify/03 - Comment bien rédiger ses fiches produits pour le SEO.md]]"
 author: "François Besson (NOIISE)"
 date_published: 2022-06-21
 date_ingested: 2026-06-19

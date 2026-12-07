@@ -2,7 +2,7 @@
 type: source
 title: "Omnichannel : définition, différences et comment l'appliquer"
 slug: omnichannel
-raw: "[[raw/assets/Omnichannel définition, différences et comment l’appliquer.md]]"
+raw: "[[06 - Marketing/05 - Omnichannel définition, différences et comment l’appliquer.md]]"
 source_url: "https://neilpatel.com/fr/blog/omnichannel/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-07-23

@@ -2,7 +2,7 @@
 type: source
 title: "Aperçu de l'IA : guide pour comprendre l'IA"
 slug: apercu-ia-guide
-raw: "[[raw/assets/Aperçu de l’IA  guide pour comprendre l’IA.md]]"
+raw: "[[02 - GEO et IA/06 - Aperçu de l’IA  guide pour comprendre l’IA.md]]"
 source_url: "https://neilpatel.com/fr/blog/questce-quun-apercu-de-iia/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-10-10

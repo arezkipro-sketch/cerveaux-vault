@@ -2,7 +2,7 @@
 type: source
 title: "Comment créer une newsletter ? Guide pratique"
 slug: newsletter-guide
-raw: "[[raw/assets/Comment créer une newsletter  Guide pratique.md]]"
+raw: "[[06 - Marketing/03 - Comment créer une newsletter  Guide pratique.md]]"
 source_url: "https://neilpatel.com/fr/blog/comment-creer-une-newsletter-guide-pratique/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-09-30

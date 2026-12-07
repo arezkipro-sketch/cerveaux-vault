@@ -2,7 +2,7 @@
 type: source
 title: "Crawl Budget : guide pour optimiser votre SEO"
 slug: crawl-budget-guide
-raw: "[[raw/assets/Crawl Budget  guide pour optimiser votre SEO.md]]"
+raw: "[[01 - SEO/3 - Technique/10 - Crawl Budget  guide pour optimiser votre SEO.md]]"
 source_url: "https://neilpatel.com/fr/blog/crawl-budget-le-guide/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-10-30

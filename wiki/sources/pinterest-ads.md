@@ -2,7 +2,7 @@
 type: source
 title: "Pinterest Ads : comment ça fonctionne et pourquoi investir"
 slug: pinterest-ads
-raw: "[[raw/assets/interest Ads comment ça fonctionne et pourquoi investir.md]]"
+raw: "[[06 - Marketing/04 - interest Ads comment ça fonctionne et pourquoi investir.md]]"
 source_url: "https://neilpatel.com/fr/blog/pinterest-ads-comment/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-12-10

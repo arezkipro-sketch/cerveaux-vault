@@ -2,7 +2,7 @@
 type: source
 title: "Reddit SEO : Guide pour augmenter le trafic et la visibilité"
 slug: reddit-seo
-raw: "[[raw/assets/Reddit SEO  Guide pour augmenter le trafic et la visibilité.md]]"
+raw: "[[06 - Marketing/01 - Reddit SEO  Guide pour augmenter le trafic et la visibilité.md]]"
 source_url: "https://neilpatel.com/fr/blog/reddit-seo/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-09-05

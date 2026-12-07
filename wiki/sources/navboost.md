@@ -2,7 +2,7 @@
 type: source
 title: "NavBoost : ce que c'est et comment il fonctionne"
 slug: navboost
-raw: "[[raw/assets/NavBoost  ce que c’est et comment il fonctionne.md]]"
+raw: "[[01 - SEO/8 - Technique avancée/11 - NavBoost  ce que c’est et comment il fonctionne.md]]"
 source_url: "https://neilpatel.com/fr/blog/navboost-ce-que-cest-et-comment/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-10-21

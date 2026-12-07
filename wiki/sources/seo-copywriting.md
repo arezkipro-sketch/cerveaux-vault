@@ -2,7 +2,7 @@
 type: source
 title: "SEO Copywriting : optimiser le contenu et générer des conversions"
 slug: seo-copywriting
-raw: "[[raw/assets/SEO Copywriting  optimiser le contenu et générer des conversions.md]]"
+raw: "[[01 - SEO/5 - Contenu et Rédaction/04 - SEO Copywriting  optimiser le contenu et générer des conversions.md]]"
 source_url: "https://neilpatel.com/fr/blog/seo-copywitring-strategies/"
 author: "Neil Patel (NP Digital)"
 date_published: 2026-01-14

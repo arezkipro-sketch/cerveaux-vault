@@ -2,7 +2,7 @@
 type: source
 title: "Vidéo marketing : qu'est-ce que c'est et pourquoi investir ?"
 slug: video-marketing
-raw: "[[raw/assets/Vidéo marketing qu’est-ce que c’est et pourquoi investir.md]]"
+raw: "[[06 - Marketing/06 - Vidéo marketing qu’est-ce que c’est et pourquoi investir.md]]"
 source_url: "https://neilpatel.com/fr/blog/video-marketing/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-07-22

@@ -2,7 +2,7 @@
 type: source
 title: "Apprenez à booster vos vidéos avec l'algorithme YouTube"
 slug: youtube-algorithme
-raw: "[[raw/assets/Apprenez à booster vos vidéos avec l’algorithme YouTube.md]]"
+raw: "[[06 - Marketing/02 - Apprenez à booster vos vidéos avec l’algorithme YouTube.md]]"
 source_url: "https://neilpatel.com/fr/blog/algorithme-youtube/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-09-09

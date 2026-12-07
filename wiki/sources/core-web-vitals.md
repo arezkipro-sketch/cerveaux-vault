@@ -2,7 +2,7 @@
 type: source
 title: "Core Web Vitals : c'est quoi ? Boostez SEO et l'expérience UX"
 slug: core-web-vitals
-raw: "[[raw/assets/Core Web Vitals  c’est quoi  Boostez SEO et l’expérience UX.md]]"
+raw: "[[01 - SEO/3 - Technique/12 - Core Web Vitals  c’est quoi  Boostez SEO et l’expérience UX.md]]"
 source_url: "https://neilpatel.com/fr/blog/core-web-vitals-cest-quoi-ameliorez-votre-seo-et-lexperience-utilisateur-avec-les-core-web-vitals/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-10-31

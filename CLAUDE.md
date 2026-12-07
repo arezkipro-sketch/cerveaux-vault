@@ -34,4 +34,4 @@ Sur demande (pas d'automatisation cron active pour l'instant) : relire les entr�
 ## Notes
 
 - Vault non versionné avec git avant 2026-07-11 — les commits auto du skill `ingest` (Step 8) ne s'appliquaient pas silencieusement. Vérifier `git status` avant de compter dessus.
-- `index.md` référence `[[overview]]` comme point d'entrée mais `wiki/overview.md` n'existe pas — lien cassé à corriger en priorité au prochain `maint`.
+- `wiki/overview.md` a été créé (voir `log.md` 2026-10-26) — le lien `[[overview]]` depuis `index.md` n'est plus cassé.

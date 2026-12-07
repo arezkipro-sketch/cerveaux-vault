@@ -2,7 +2,7 @@
 type: source
 title: "Search Everywhere Optimization : Le nouveau SEO"
 slug: search-everywhere-optimization
-raw: "[[raw/assets/Search Everywhere Optimization  Le nouveau SEO.md]]"
+raw: "[[02 - GEO et IA/05 - Search Everywhere Optimization  Le nouveau SEO.md]]"
 source_url: "https://neilpatel.com/fr/blog/serach-everywhere-optimization/"
 author: "Neil Patel (NP Digital)"
 date_published: 2025-12-12

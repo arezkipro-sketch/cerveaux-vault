@@ -2,7 +2,7 @@
 type: source
 title: "Rédaction SEO de fiches produits e-commerce"
 slug: benjamin-thiers-fiches-produits
-raw: "[[raw/assets/Rédaction SEO de fiches produits e-commerce - Benjamin Thiers, expert SEO]]"
+raw: "[[03 - E-commerce Shopify/02 - Rédaction SEO de fiches produits e-commerce - Benjamin Thiers, expert SEO.md]]"
 author: "Benjamin Thiers"
 date_published: 2023-09-28
 date_ingested: 2026-06-19
