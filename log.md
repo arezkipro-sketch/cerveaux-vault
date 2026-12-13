@@ -2821,3 +2821,5 @@ Vérification publique ajoutée : les 10 pages affichent bien les metas publiée
 - **Point de vigilance** (non lié au sourcing du jour, signalé depuis le 2026-12-05, remonté à l'humain par notification push le 2026-12-11) : @oscar.cocker.spaniel et @petit.loup.francais ont toujours leur relance finale au badge "À valider" depuis le 2026-08-14 (`last-sent`="2026-08-12"), désormais ~4 mois sans envoi via `hce_outreach.py` — toujours non résolu, pas de re-notification aujourd'hui (déjà signalé, rien de nouveau sur ce point précis).
 - Aucun handle inventé, aucun chiffre fabriqué.
 - Mise à jour de la ligne "Dernière recherche" en haut de `tracking/influenceurs-hce-suivi.html` (ancienne ligne du 2026-12-12 remplacée par la nouvelle, pas dupliquée). Table des écartés inchangée (~185, aucun ajout confirmable aujourd'hui).
+
+## [2026-12-13] synthesis | Rien à synthétiser cette semaine
