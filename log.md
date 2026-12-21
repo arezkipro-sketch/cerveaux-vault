@@ -2927,3 +2927,11 @@ Vérification publique ajoutée : les 10 pages affichent bien les metas publiée
 - Mise à jour de la ligne "Dernière recherche" en haut de `tracking/influenceurs-hce-suivi.html` (ancienne ligne du 2026-12-19 remplacée, pas dupliquée). Table des écartés inchangée (~195, aucun ajout aujourd'hui).
 
 ## [2026-12-20] synthesis | Rien à synthétiser cette semaine
+
+## [2026-12-21] maint | Maintenance hebdo automatisée — rien à signaler
+- **Anomalie git détachée au démarrage** (même symptôme récurrent, voir note en tête de `CLAUDE.md`) : `HEAD` détaché sur `ae8e172`, branche locale `main` 2 commits en retard. `git fetch` a confirmé qu'`origin/main` était déjà à `ae8e172` (aucun travail non poussé, working tree propre) → corrigé par `git checkout main && git merge --ff-only origin/main`, fast-forward pur, aucune perte.
+- Wikilinks vérifiés : `grep -rohE '\[\[[^]]+\]\]' wiki/ | sort -u` → 735 cibles uniques, dont 715 une fois les variantes d'alias (`|`) et d'ancre (`#`) normalisées. Chaque cible résout vers un fichier existant quelque part dans le vault (y compris les anciens dossiers Obsidian `01 - SEO/`…`09 - Méthode e-com Google Ads/` à la racine, référencés par certaines pages `wiki/sources/`).
+- **Liens cassés trouvés/corrigés : 0.** Le seul candidat relevé, `` `[[X]]` `` dans `wiki/topics/synthese-2026-W32.md`, est — comme les semaines précédentes — un exemple de syntaxe cité entre backticks dans la prose ("ambiguïté de résolution `[[X]]`"), pas un wikilink réel. Laissé tel quel.
+- **Pages orphelines repérées : 1, déjà connue.** `wiki/concepts/personas-harnais-chien-expert.md` reste sans backlink entrant (0/218 concepts, 0/60 entités orphelins sinon). Non corrigée : ajouter un lien entrant nécessiterait d'éditer une autre page existante, hors périmètre "trivial et sûr" d'un correctif automatisé — à traiter manuellement ou lors d'un prochain ingest touchant ce domaine (harnais chien / Wildone).
+- **Entrées index.md ajoutées : 0.** Tous les fichiers présents dans `wiki/sources/` (246), `wiki/concepts/` (218), `wiki/entities/` (60) et `wiki/topics/` (12) sont déjà référencés dans `index.md`.
+- Vault sain cette semaine, aucune autre action nécessaire.
