@@ -2949,3 +2949,11 @@ Vérification publique ajoutée : les 10 pages affichent bien les metas publiée
 - **Point de vigilance** (non lié au sourcing du jour, signalé depuis le 2026-12-05, remonté à l'humain par notification push le 2026-12-11) : @oscar.cocker.spaniel et @petit.loup.francais ont toujours leur relance finale au badge "À valider" depuis le 2026-08-14 (`last-sent`="2026-08-12"), désormais plus de 4 mois sans envoi via `hce_outreach.py` — toujours non résolu, pas de re-notification aujourd'hui sur ce point précis (déjà signalé, rien de nouveau).
 - Aucun handle inventé, aucun chiffre fabriqué.
 - Mise à jour de la ligne "Dernière recherche" en haut de `tracking/influenceurs-hce-suivi.html` (ancienne ligne du 2026-12-20 remplacée, pas dupliquée). Table des écartés inchangée (~196, aucun ajout aujourd'hui).
+
+## [2026-12-22] outreach | Sourcing influenceurs HCE — 0 nouveau candidat, 0 écarté
+- Recherche directe (sans subagent) : plateforme Reech/SocialVox, programme ambassadeurs Ruffwear France, hashtags #harnaischien/#harnaissanstraction, annuaire Upfluence, classement HiveInfluence "Top 10 Pet Instagram France" (juillet 2026), nouvel annuaire janney.ai, réseau Ambassa'Dog/Dog-Reporters d'EmmèneTonChien.com.
+- Aucun candidat confirmable trouvé : HiveInfluence dominé par des comptes business (Ultra Premium Direct, Skyzune Art, My Pet Agency, zooplus France) + 2 déjà écartés (@albertschrei, @kadonimo) ; pistes @__mexie__, @un_amour_de_rubis et "unbrindelylla" non confirmables (espèce/pays/activité/abonnés introuvables) — non ajoutées (règle anti-fabrication), non écartées non plus faute de raison confirmée.
+- WebFetch bloqué (ENOTFOUND) sur tous les domaines neufs testés aujourd'hui : www.woo.paris, influee.co, thesocialcat.com, www.janney.ai.
+- Relances (étape 3) : aucune carte au badge "Contacté" — rien à rédiger.
+- Point de vigilance inchangé (non re-notifié) : relances finales @oscar.cocker.spaniel / @petit.loup.francais toujours non envoyées depuis le 2026-08-14 (>4 mois), déjà signalé à l'humain le 2026-12-11.
+- `tracking/influenceurs-hce-suivi.html` : ligne "Dernière recherche" mise à jour.
