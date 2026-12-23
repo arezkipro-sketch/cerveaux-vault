@@ -2957,3 +2957,17 @@ Vérification publique ajoutée : les 10 pages affichent bien les metas publiée
 - Relances (étape 3) : aucune carte au badge "Contacté" — rien à rédiger.
 - Point de vigilance inchangé (non re-notifié) : relances finales @oscar.cocker.spaniel / @petit.loup.francais toujours non envoyées depuis le 2026-08-14 (>4 mois), déjà signalé à l'humain le 2026-12-11.
 - `tracking/influenceurs-hce-suivi.html` : ligne "Dernière recherche" mise à jour.
+
+## [2026-12-23] outreach | Sourcing influenceurs HCE
+- Lu `CLAUDE.md` puis `wiki/concepts/marketing-influence-affiliation.md` avant sourcing.
+- **Anomalie git détachée au démarrage** (même symptôme récurrent, voir note en tête de `CLAUDE.md`) : `HEAD` détaché sur `4174333` (déjà à jour avec `origin/main`). `git fetch` a confirmé qu'aucun travail n'était non poussé → corrigé par `git checkout main && git merge --ff-only origin/main`, fast-forward pur, aucune perte.
+- Fichier de suivi lu intégralement avant modification : 16 ouvertures/16 fermetures `CARD` intactes, 16 handles uniques, aucune carte au badge "Contacté"/"Relance".
+- Sourcing (étape 1, délégué à un subagent dédié, ~18 `WebSearch` + 3 `WebFetch`) : angles neufs jamais testés — TikTok Shop France harnais/laisse, "GoAffPro" + chien France, giveaways/concours de Noël chien 2026, YouTube Shorts chien francophones, ambassadeurs/affiliés Julius-K9 France et Non-stop Dogwear France, Pinterest créateurs chien France, "test harnais sans traction" réseaux sociaux, réseau Ambassa'Dog/Dog-Reporters d'EmmèneTonChien.com réexploré.
+- **1 nouveau candidat retenu** : **@nnp.fr** (Mathilde, Aix-en-Provence, Instagram, ~38,4K abonnés source Socialveins, non vérifié en direct) — 2 chiens (Ninja, Pawan), contenu 100% chien (canicross, baignades, spots dog-friendly), ancienne "Dog-Reporter" EmmèneTonChien.com. Dans le gabarit IG. Pas d'email trouvé → contact DM uniquement, message rédigé, ajouté à `readyGrid`.
+- **1 nouvel écarté** : **@stiltontheaussie** (berger australien né en France, Alexina Bonnaventure) — compte basé à Dallas, Texas (USA) depuis 2021 (Dallas Morning News) → hors audience France malgré l'origine française du chien.
+- **Pistes nommées non confirmables, non ajoutées** (règle anti-fabrication) : @jaiko_samoyede et @taiko_husky (réseau Ambassa'Dog, aucun chiffre d'abonnés trouvé) ; astrid_murphy68 (canicross, citée par EmmèneTonChien, compte non localisable).
+- WebFetch bloqué (ENOTFOUND) sur www.woo.paris et www.nonstopdogwear.com.
+- Relances (étape 3) : vérifié intégralement, toujours aucune carte au badge "Contacté" → rien à rédiger aujourd'hui.
+- **Point de vigilance inchangé** (signalé depuis le 2026-12-05, remonté à l'humain par notification push le 2026-12-11) : relances finales @oscar.cocker.spaniel / @petit.loup.francais toujours non envoyées depuis le 2026-08-14 (`last-sent`="2026-08-12", désormais >4 mois) — toujours non résolu, pas de re-notification aujourd'hui (déjà signalé, rien de nouveau).
+- Aucun handle inventé, aucun chiffre fabriqué.
+- `tracking/influenceurs-hce-suivi.html` : ligne "Dernière recherche" mise à jour, table des écartés +1 entrée (~193).
